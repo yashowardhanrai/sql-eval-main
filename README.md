@@ -119,7 +119,7 @@ The framework evaluates models using:
 ## 1. Clone Repository
 
 ```bash
-git clone https://github.com/AmoghInfinity/SQL_Eval.git
+git clone https://github.com/yashowardhanrai/sql-eval-main.git
 cd SQL_EVAL
 ```
 
@@ -170,16 +170,8 @@ ollama pull qwen2.5-coder:7b
 ### DeepSeek-Coder
 
 ```bash
-ollama pull deepseek-coder:6.7b
+ollama pull  deepseek-coder-v2:16b
 ```
-
-### Mistral
-
-```bash
-ollama pull mistral:7b
-```
-
----
 
 # Database Setup
 
